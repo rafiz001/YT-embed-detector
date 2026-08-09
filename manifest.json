@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Embed Detector",
+  "version": "1.0",
+  "description": "Detects all YouTube embeds (including no-cookie) and shows original links.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}

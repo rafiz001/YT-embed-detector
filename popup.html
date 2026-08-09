@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Embeds</title>
+  <style>
+    body {
+      width: 400px;
+      max-height: 500px;
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 16px;
+      margin-top: 0;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    #links {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      overflow-y: auto;
+      max-height: 400px;
+    }
+    #links li {
+      padding: 6px 0;
+      border-bottom: 1px solid #eee;
+      word-break: break-all;
+    }
+    #links li a {
+      color: #065fd4;
+      text-decoration: none;
+    }
+    #links li a:hover {
+      text-decoration: underline;
+    }
+    #no-links {
+      color: #666;
+      font-style: italic;
+    }
+    .refresh {
+      margin-top: 10px;
+      text-align: right;
+    }
+    .refresh button {
+      background: #065fd4;
+      color: white;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    .refresh button:hover {
+      background: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+  <h2>YouTube Embeds Found</h2>
+  <ul id="links"></ul>
+  <div id="no-links">No YouTube embeds detected on this page.</div>
+  <div class="refresh">
+    <button id="refreshBtn">Refresh</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
