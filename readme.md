@@ -34,7 +34,7 @@ Have you ever landed on a page with a YouTube embed (or a `youtube-nocookie.com`
 
 1. **Download or clone** this repository:
    ```bash
-   git clone https://github.com/yourusername/youtube-embed-detector.git
+   git clone https://github.com/rafiz001/YT-embed-detector.git
    ```
    (or download the ZIP and extract it)
 
